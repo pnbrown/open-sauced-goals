@@ -1,9 +1,9 @@
 [
   {
     "full_name": "immich-app/immich",
-    "stargazers_count": 120861,
-    "open_issues_count": 640,
-    "forks_count": 7768
+    "stargazers_count": 121094,
+    "open_issues_count": 657,
+    "forks_count": 7803
   },
   {
     "full_name": "maveio/core",
@@ -13,27 +13,27 @@
   },
   {
     "full_name": "mingrammer/diagrams",
-    "stargazers_count": 42842,
-    "open_issues_count": 401,
-    "forks_count": 2735
+    "stargazers_count": 42844,
+    "open_issues_count": 403,
+    "forks_count": 2737
   },
   {
     "full_name": "kju4q/ai-weekend-builds",
-    "stargazers_count": 685,
+    "stargazers_count": 691,
     "open_issues_count": 0,
-    "forks_count": 182
+    "forks_count": 185
   },
   {
     "full_name": "VictorEijkhout/TheArtofHPC_pdfs",
-    "stargazers_count": 923,
+    "stargazers_count": 925,
     "open_issues_count": 0,
-    "forks_count": 114
+    "forks_count": 115
   },
   {
     "full_name": "TechUnRestricted/WinDiskWriter",
-    "stargazers_count": 5005,
+    "stargazers_count": 5021,
     "open_issues_count": 37,
-    "forks_count": 154
+    "forks_count": 155
   },
   {
     "full_name": "bradleyd/devops_for_the_desperate",
@@ -43,15 +43,15 @@
   },
   {
     "full_name": "paiml/python_devops_book",
-    "stargazers_count": 513,
+    "stargazers_count": 514,
     "open_issues_count": 15,
-    "forks_count": 349
+    "forks_count": 348
   },
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 129222,
-    "open_issues_count": 3355,
-    "forks_count": 45056
+    "stargazers_count": 128993,
+    "open_issues_count": 3418,
+    "forks_count": 45070
   },
   {
     "full_name": "natalisucks/natalisucks",
@@ -61,8 +61,8 @@
   },
   {
     "full_name": "numaproj/numaflow",
-    "stargazers_count": 2836,
-    "open_issues_count": 305,
+    "stargazers_count": 2835,
+    "open_issues_count": 304,
     "forks_count": 191
   },
   {
@@ -73,9 +73,9 @@
   },
   {
     "full_name": "vmware/pinniped",
-    "stargazers_count": 742,
-    "open_issues_count": 117,
-    "forks_count": 88
+    "stargazers_count": 741,
+    "open_issues_count": 120,
+    "forks_count": 89
   },
   {
     "full_name": "kefir500/ghstats",
@@ -91,15 +91,15 @@
   },
   {
     "full_name": "vmware-tanzu/community-edition",
-    "stargazers_count": 1317,
+    "stargazers_count": 1316,
     "open_issues_count": 9,
     "forks_count": 296
   },
   {
     "full_name": "ardanlabs/gotraining",
-    "stargazers_count": 12231,
+    "stargazers_count": 12234,
     "open_issues_count": 0,
-    "forks_count": 2179
+    "forks_count": 2178
   },
   {
     "full_name": "bdougie/awesome-black-developers",
@@ -109,7 +109,7 @@
   },
   {
     "full_name": "wzchen/probability_cheatsheet",
-    "stargazers_count": 3171,
+    "stargazers_count": 3170,
     "open_issues_count": 3,
     "forks_count": 694
   },
@@ -133,27 +133,27 @@
   },
   {
     "full_name": "kelseyhightower/kubernetes-the-hard-way",
-    "stargazers_count": 50938,
+    "stargazers_count": 50966,
     "open_issues_count": 58,
-    "forks_count": 15989
+    "forks_count": 15988
   },
   {
     "full_name": "twilio-labs/function-templates",
     "stargazers_count": 409,
     "open_issues_count": 88,
-    "forks_count": 343
+    "forks_count": 342
   },
   {
     "full_name": "kubernetes-retired/kui",
-    "stargazers_count": 2890,
+    "stargazers_count": 2889,
     "open_issues_count": 6,
     "forks_count": 185
   },
   {
     "full_name": "nvbn/thefuck",
-    "stargazers_count": 98017,
+    "stargazers_count": 98051,
     "open_issues_count": 475,
-    "forks_count": 3970
+    "forks_count": 3975
   },
   {
     "full_name": "cloud-annotations/workshop-template",
